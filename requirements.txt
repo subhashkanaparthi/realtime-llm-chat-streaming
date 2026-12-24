@@ -1,0 +1,5 @@
+# Only the FastAPI layer (app/main.py) needs these.
+# The core logic in app/ and the tests in tests/ are standard-library only.
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
